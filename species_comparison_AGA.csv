@@ -1,0 +1,9 @@
+﻿Taxonomic_Group,Species,Codon_Table,WT_Codon,WT_AA,Silent,Missense,Nonsense,Stop-retained,Read-through
+Vertebrate (Nuclear),Homo sapiens (Human),1,AGA,R,2,6,1,0,0
+Vertebrate (Mitochondrial),Mus musculus (Mouse mtDNA),2,AGA,*,0,0,0,1,8
+Prokaryote (Mycoplasma),Mycoplasma genitalium,4,AGA,R,2,7,0,0,0
+Invertebrate (Mitochondrial),Drosophila melanogaster (Fruit fly mtDNA),5,AGA,S,3,6,0,0,0
+Ciliate (Non-standard Stop),Tetrahymena thermophila,6,AGA,R,2,6,1,0,0
+Prokaryote (Standard Bacteria),Escherichia coli (E. coli),11,AGA,R,2,6,1,0,0
+Eukaryotic Microbe (Alt Yeast),Candida albicans (Yeast),12,AGA,R,2,6,1,0,0
+Plant (Nuclear),Arabidopsis thaliana,1,AGA,R,2,6,1,0,0

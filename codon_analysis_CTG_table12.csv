@@ -1,0 +1,14 @@
+﻿# [해석 범위 및 한계 안내]
+# 본 분석 결과는 지정된 유전암호 테이블(Codon Table) 기반의 코돈 번역 및 단일 염기 변이 유형 분류 결과이다.
+# 입력 기준: DNA(A, T, G, C) 및 RNA(U) 염기를 모두 허용하며, 분석 일관성을 위해 내부적으로 DNA(U -> T) 기준으로 표준화하여 처리한다.
+# 실제 생체 내(in vivo) 전사·번역 조절, mRNA 안정성, 단백질의 3차원 구조 및 기능 변화, 나아가 개체 수준의 표현형 변화까지 직접적으로 증명하거나 보장하지 않는다.
+Table,Position,Ref_Base,Alt_Base,WT_Codon,Mut_Codon,WT_AA,Mut_AA,Mutation_Type
+12,1,C,A,CTG,ATG,S,M,Missense
+12,1,C,T,CTG,TTG,S,L,Missense
+12,1,C,G,CTG,GTG,S,V,Missense
+12,2,T,A,CTG,CAG,S,Q,Missense
+12,2,T,G,CTG,CGG,S,R,Missense
+12,2,T,C,CTG,CCG,S,P,Missense
+12,3,G,A,CTG,CTA,S,L,Missense
+12,3,G,T,CTG,CTT,S,L,Missense
+12,3,G,C,CTG,CTC,S,L,Missense
